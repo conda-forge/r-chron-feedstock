@@ -1,15 +1,15 @@
-{% set version = "2.3-63" %}
+{% set version = "2.3-64" %}
 {% set posix = 'm2-' if win else '' %}
 
 package:
   name: r-chron
-  version: "{{ version|replace('-', '_') }}"
+  version: {{ version|replace('-', '_') }}
 
 source:
   url:
     - {{ cran_mirror }}/src/contrib/chron_{{ version }}.tar.gz
     - {{ cran_mirror }}/src/contrib/Archive/chron/chron_{{ version }}.tar.gz
-  sha256: 473520749fec23e2395ba43d54e0b5f0594f9b4c74edd6608edf10da9ec4128f
+  sha256: 38526e2e7aed089a9d17763ff201228ca636d817a2cbcba3ebed5fbfa5308878
 
 build:
   number: 0
